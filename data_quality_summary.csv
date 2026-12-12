@@ -1,0 +1,12 @@
+Column,Data_Type,Missing_Values,Unique_Values
+CustomerID,object,0,15
+Gender,string,0,2
+Age,int64,0,15
+TenureMonths,int64,0,15
+SubscriptionType,string,0,3
+MonthlyCharges,float64,0,3
+TotalCharges,float64,0,15
+ContractType,string,0,3
+SupportTickets,int64,0,7
+PaymentMethod,string,0,4
+Churn,string,0,2
